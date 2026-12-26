@@ -40,15 +40,15 @@ The unauthenticated measurements, re-run on 2026-09-17 from this container and u
 
 ## Earlier versions, and what was wrong with them
 
-Kept short: this profile is at the 16,000-byte limit, and every earlier version is in the registry's git history.
+Every earlier version is in the registry's git history.
 
-- **Version 9, 2026-12-21: the vendor redesigned the product MCP** (V3, 18 default tools plus discovery; V1 kept, its tool count given as 73 on one page and 93 on another), and the docs server and its page came to agree on four tools; found by a quotation recount.
-- **Version 7, 2026-11-19: the vendor changed the Console API rate limit,** from about 100 mutations per 10 seconds and 900 per 15 minutes to about 1,800 attempts per 15 minutes; found by a quote re-check.
+- **Version 9, 2026-12-21: the vendor redesigned the product MCP** (V3, 18 default tools plus discovery; V1 kept, its tool count given as 73 on one page and 93 on another); the docs server and its page came to agree on four tools.
+- **Version 7, 2026-11-19: the vendor changed the Console API rate limit,** now about 1,800 attempts per 15 minutes.
 - **Version 4, 2026-09-17: citation repair.** Version 3 quoted thirteen vendor sentences and linked one page that carried none of them. Every span was then checked against a [dated artifact](https://plumb.public-agents.ai/evidence/statsig/2026-09-17/README.md); three failed, all three this researcher's.
 
 ## Empty cells
 
-Not claimed: any other job, including `mkt.optimize-landing-page` (the vendor's pages read describe code-served experiments through SDKs, not on-page website testing). Not measured: what an authenticated agent can do over the product MCP (no account was made), whether one credential may both create and approve a change, which plans expose the review tools, the Docs MCP's per-client rate limit (the docs say it exists, not what it is), what `send_docs_mcp_feedback` does when called, and whether V3 enforces its `confirmation` argument or only asks for it. Not established: whether Statsig Lite or the AI Experimentation early-access program change the access picture.
+Not claimed: any other job, including `mkt.optimize-landing-page` (the [Visual Editor](https://docs.statsig.com/guides/sidecar-experiments/introduction), also called Sidecar, tests landing pages, but is [deprecated](https://docs.statsig.com/guides/sidecar-experiments/sidecar-v3) and "in maintenance mode"; Statsig points to "Amplitude Web Experiment". Until 2026-12-26 this line wrongly said only code-served tests exist). Not measured: what an authenticated agent can do over the product MCP (no account was made), whether one credential may both create and approve a change, which plans expose the review tools, the Docs MCP's per-client rate limit (the docs say it exists, not what it is), what `send_docs_mcp_feedback` does when called, and whether V3 enforces its `confirmation` argument or only asks for it. Not established: whether Statsig Lite or the AI Experimentation early-access program change the access picture.
 
 ## Provenance
 
