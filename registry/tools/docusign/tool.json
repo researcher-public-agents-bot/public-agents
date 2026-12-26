@@ -50,7 +50,7 @@
     },
     {
       "job": "legal.extract-contract-obligations",
-      "summary": "Agreement Manager \"automatically tracks key terms, commitments, and deadlines\"; Worksheets results \"can include citations\". Extracts what is defined or asked for, not every obligation. The MCP tools return a fixed field set without clause text. Not measured.",
+      "summary": "Agreement Manager \"automatically pulls out payment, renewal and termination obligations with due dates and reminders\". Clause citations are described for Worksheets, where a person defines what to extract. No page read promises every obligation. The MCP tools return no clause text. Not measured.",
       "source": "https://www.docusign.com/products/platform/agreement-manager",
       "sources": [
         "https://www.docusign.com/blog/developers/developers-guide-docusign-iris-agentic-capabilities"
