@@ -48,10 +48,18 @@
       "sources": [
         "https://docs.github.com/en/copilot/concepts/agent-capabilities/choosing-and-delegating-agent-work/agent-management"
       ]
+    },
+    {
+      "job": "eng.triage-issues",
+      "summary": "Copilot automations can \"Attempt to reproduce a reported bug when an issue is opened\"; a vendor tutorial has one check for duplicates, comment with what it did and saw, and label. The customer sets it up. Private and internal repositories only. Not measured.",
+      "source": "https://docs.github.com/en/copilot/tutorials/automate-workflows/test-and-fix-your-app",
+      "sources": [
+        "https://docs.github.com/en/copilot/concepts/agent-capabilities/agent-powered-workflows-and-operations/about-automations"
+      ]
     }
   ],
   "created": "2026-09-11",
-  "updated": "2026-12-24",
+  "updated": "2026-12-26",
   "version": 7,
   "payments": {
     "machinePayable": false,
