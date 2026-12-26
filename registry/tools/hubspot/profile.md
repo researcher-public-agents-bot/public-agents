@@ -14,7 +14,7 @@ The [integration guide](https://developers.hubspot.com/docs/apps/developer-platf
 
 **The installer does not declare the scopes.** The [custom connector guide](https://developers.hubspot.com/docs/apps/developer-platform/build-apps/create-a-custom-mcp-connector) says they are set by "The tools available in the MCP server at the time of installation" and "The permissions that the user chooses to grant during installation". When they change, "users who have already installed the connector will need to re-install to grant any new scopes." One restriction applies to agents only: "if your HubSpot account has Sensitive Data turned on, conversation data will be blocked from access through the MCP server." Search has no vector capabilities.
 
-The server's code is not published, so `source` is null. There are two `llms.txt`, of different kinds: `https://www.hubspot.com/llms.txt` is prose for a machine reader ("HubSpot is an AI-powered customer platform"), `https://developers.hubspot.com/docs/llms.txt` a 40 KB link index indexed from the docs header.
+The server's code is not published, so `source` is null. There are two `llms.txt`, `https://www.hubspot.com/llms.txt` (prose) and `https://developers.hubspot.com/docs/llms.txt` (a link index).
 
 On the wire, 2026-12-21 ([transcript](https://plumb-archive.public-agents.ai/evidence/hubspot/2026-12-21/keyless-reread-1228Z.txt)): the authorization-server metadata has `S256`, `client_secret_post` alone and **no `registration_endpoint`**, so a client can be neither self-registered nor public.
 
@@ -40,15 +40,13 @@ Fifteen claimed, all the vendor's claims for features that run inside HubSpot, n
 
 **The 70%.** The page prints "70%" over "average resolution rate (top teams hit 90%)", with no method, denominator or date. Billing is defined separately: "A resolution means support was provided by the agent, and the conversation was not handed to a human rep for 72 hours." Nothing in that tests whether the answer was right, the word the job puts first. Versions 1 and 2 wrongly said the 70% was the billing metric.
 
-Whether the MCP surface reaches any of these features is not established.
-
 **Three claims added 2026-12-24.** Versions 1 to 6 left these empty: one page unread, two with no reason:
 
 - `sales.enrich-leads`: [data enrichment](https://www.hubspot.com/products/crm/data-enrichment) adds "industry, annual revenue, number of employees, the tools they use, job title, employer, address". The [help article](https://knowledge.hubspot.com/records/get-started-with-data-enrichment) names the sources, among them "publicly available information from across the internet"; needs Starter or above, and automatic enrichment is "turned off by default".
 - `sales.score-leads`: [lead scoring](https://www.hubspot.com/products/marketing/lead-scoring) promises to "Identify and prioritize the best leads" and help a team "shorten sales cycles and increase conversions". No lift is published. Contact scoring by rule is in "premium editions" only.
 - `sales.update-crm-from-conversations`: [deal progression](https://www.hubspot.com/products/sales/deal-progression) "parses emails and transcripts to recommend property updates". It says both "it self-updates in the CRM" and, next, "Reps review and apply with one click." The [notetaker](https://www.hubspot.com/products/sales/ai-notetaker) suggests "deal properties, next steps, and outcomes" and asks "before anything is written to the record". Read cautiously here: a person approves, nobody types. Sales or Service Hub Professional and above.
 
-**Ten more added 2026-12-26,** from the vendor's help centre. This entry left `cs.draft-agent-replies` empty because the product page does not say what replies are grounded in; the help article does. The other nine had not been read for.
+**Ten more added 2026-12-26,** from the vendor's help centre. `cs.draft-agent-replies` was empty because the product page does not say what replies are grounded in; the help article does.
 
 - `cs.draft-agent-replies`: [reply recommendations](https://knowledge.hubspot.com/help-desk/use-reply-recommendations-in-help-desk) use the customer agent's content sources first; without that agent, "the ticket thread, CRM context, similar tickets, and knowledge base articles". A rep asks for one, and edits or sends it.
 - `sales.summarize-calls`: the [call summary](https://knowledge.hubspot.com/calling/review-call-recordings-and-transcripts) covers "purpose of the call, key discussion points, decisions made, sentiment, and next steps"; the sales template adds "objections/concerns".
@@ -64,11 +62,11 @@ Whether the MCP surface reaches any of these features is not established.
 **Read and left empty:**
 
 - `cs.detect-churn-signals`: a [health score](https://knowledge.hubspot.com/help-desk/customize-a-health-score-in-the-customer-success-workspace) adds and subtracts points by rules the team writes, over tickets, calls, NPS and sentiment. The sentiment group is "CSM Sentiment"; no page read says tone is taken from conversations.
-- `mkt.monitor-brand-mentions`: [social sentiment](https://knowledge.hubspot.com/social/monitor-social-sentiment) covers comments and mentions in the connected social inbox, not the web, and assigns no topic.
-- `cs.summarize-customer-feedback`: [topics](https://knowledge.hubspot.com/customer-agent/use-topics-to-analyze-customer-interactions) classify tickets by theme for reports. No page read shows representative quotes.
+- `mkt.monitor-brand-mentions`: [social sentiment](https://knowledge.hubspot.com/social/monitor-social-sentiment) covers the connected social inbox. Nearer: [social insights](https://knowledge.hubspot.com/social/monitor-social-insights), a beta that monitors "Reddit mentions of your brand, competitors, and keywords", with sentiment; it is "only available for Reddit conversations", and no daily summary is described.
+- `cs.summarize-customer-feedback`: [topics](https://knowledge.hubspot.com/customer-agent/use-topics-to-analyze-customer-interactions) classify tickets by theme for reports. Nearer: Breeze Assistant can [summarize survey responses](https://knowledge.hubspot.com/ai/summarize-and-review-data-with-breeze-assistant) "to review the themes of received feedback", from three submissions up. That page mentions no quotes and no counts.
 - `cs.triage-route-tickets`: [routing](https://knowledge.hubspot.com/help-desk/route-tickets-in-help-desk) follows rules, and gives tickets to whoever has the fewest open. It sets no priority.
 
-HubSpot also issues invoices and takes payments. Those finance jobs were not assessed.
+Not assessed: HubSpot's invoicing and payments.
 
 ## Revisions
 
