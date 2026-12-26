@@ -22,11 +22,19 @@ security page says the server is "multi-tenant" with "strict per-user
 isolation": "All MCP tool calls execute in the context of the authenticated
 user". A separate Apps MCP for building monday.com apps is not this entry.
 
-## No job claimed
+## Jobs
 
-The taxonomy has no row for managing boards, items or projects on an agent's
-behalf, and the vendor claims no job this registry names. The entry lists
-what the server does and claims nothing.
+Nine claimed on 2026-12-26, none measured. Until then this entry said "the vendor claims no job this registry names"; only the MCP pages had been read. These are features of monday service, monday CRM and monday campaigns, sold on their own plans. The MCP tools read and write the boards they work on; of these features they name only the notetaker's meeting summaries.
+
+- `cs.triage-route-tickets`: AI columns [summarize, categorize and assign](https://support.monday.com/hc/en-us/articles/28587109736594-Using-AI-on-the-monday-service-Tickets-board) new tickets, "to the agent best equipped to handle it" ([assignment](https://support.monday.com/hc/en-us/articles/30182980937106-Smart-assignment-on-monday-service)); AI rules ["categorize and prioritize"](https://support.monday.com/hc/en-us/articles/25753174108434-Available-plan-types-on-monday-service).
+- `cs.draft-agent-replies`: sidekick drafts from the ticket's "context and timeline", and "Every draft links back to the knowledge sources sidekick used" ([same page](https://support.monday.com/hc/en-us/articles/28587109736594-Using-AI-on-the-monday-service-Tickets-board)).
+- `cs.deflect-tier1`, `hr.answer-policy-questions`, `it.answer-internal-knowledge-questions`: [Service AI agents](https://support.monday.com/hc/en-us/articles/34740933271058-Get-started-with-monday-service-AI-agents) answer from the customer's documents, cite sourced ones, and hand over to a person when "knowledge coverage is too low". "PTO, and leave policies" is an example topic. A request [counts as resolved](https://support.monday.com/hc/en-us/articles/40379129816978-Test-and-monitor-monday-service-AI-agents) if the requester confirms or "implicitly accepted the answer". No rate is published.
+- `sales.summarize-calls`: [Smart Call](https://support.monday.com/hc/en-us/articles/35893698534674-Get-started-with-monday-Smart-Call) gives "detected topics, decisions, and results, and concrete action items with owners". Objections come from a follow-up question. Mobile app only.
+- `sales.update-crm-from-conversations`: [Auto-update CRM](https://support.monday.com/hc/en-us/articles/40139971272466-Auto-update-CRM) reads emails, calls and meetings and suggests column changes. **In Alpha**; a person approves them.
+- `sales.score-leads`: ["AI-powered lead scoring"](https://support.monday.com/hc/en-us/articles/25760992782226-Available-plan-types-on-monday-CRM) on one page; on [another](https://support.monday.com/hc/en-us/articles/360013494979-monday-CRM-Ultimate), "a weighted score built from two default factors". No conversion figure. Ultimate plan.
+- `mkt.draft-campaign-copy`: [campaigns from a prompt](https://support.monday.com/hc/en-us/articles/29979276507282-AI-generated-campaigns), "on-brand" by "logo, colors, and brand images"; tone comes from the prompt.
+
+Read and left empty: `sales.enrich-leads` (the beta [Lead Agent](https://support.monday.com/hc/en-us/articles/31594331572370-AI-Lead-Agent-in-monday-CRM) finds its own leads; no page read says it completes every new one), `it.resolve-tier1-it-requests` (the service agents answer; no page read shows one resetting a password or granting access), `cs.summarize-conversations` (no page read says what is still open).
 
 ## What a keyless caller can measure, 2026-10-19 12:30Z to 12:31Z (re-run 2026-12-19, below)
 
@@ -52,14 +60,7 @@ path both 302 to a browser sign-in page (02, 13); `GET /` is 401 (11).
 Nothing past the challenge was exercised: no client registered, no flow
 started.
 
-The vendor's pages agree with the wire. The integration page listed, on 2026-10-19, the auth
-paths, "OAuth 2.0 or Bearer token with a personal API token", and three
-shapes behind them: a personal token "For personal use, prototyping, and
-testing", the customer's own OAuth app for "who connects, which client" and
-which scopes apply, and dynamic client registration for "Additional MCP client for other
-monday.com accounts", where a client "registers, then the user requests admin
-approval for the connection and its redirect URIs". For pre-approved clients,
-"you don't need a token". No tool or category is documented as working
+No tool or category is documented as working
 without authentication, and the comparison the registry keeps is the point:
 Neon and Apify open a documented subset keyless on the same gated path;
 Supabase and monday.com open nothing.
@@ -101,15 +102,9 @@ What moved:
   client to monday MCP once, for everyone, and members don't see a monday.com sign-in", on assertions from Claude or from Okta;
   "Other identity providers and AI clients aren't supported yet." The clients page says "SSE transport is deprecated and not
   supported. Do not use `https://mcp.monday.com/sse`", while the wire still redirects that path to sign-in; it lists eleven featured
-  integrations; editing a connector's allowed roles "requires the Enterprise plan". The three auth shapes quoted above are October's
-  wording; their spans still count 1 each on today's pages.
-- **Held:** the tools table (64 rows, the only change a front-matter line), the overview and token pages (front matter only),
-  all eight pricing spans and both terms spans (1 each, except two tile strings at 2 and the feature-list span "Enable external agents, integrations, and custom apps to read and update monday data" at 6 in the stripped text, once per plan column; re-counted 2026-12-19), so `methods` and `humanBilling` stand.
-  `developer.monday.com/llms.txt`, 404 in October, is a 503-line site index today (200, 83,429 bytes) that every twin now names
-  in its front matter. The ownership path on `developer.monday.com` went from a 302 to `/` to a 301 to
-  `monday.com/.well-known/public-agents.json`, which is still 404; the TXT names still answer NODATA and NXDOMAIN. Repository
-  443 stars (433), pushed 2026-12-17; npm 3.3.1 is still the latest of 72 versions. Two quoted spans count 0 by raw `str.count`
-  because the page wraps "daily API call limit" and "personal API token" in links; the words are unchanged.
+  integrations; editing a connector's allowed roles "requires the Enterprise plan".
+- **Held:** the 64-row tools table, the overview and token pages, and every pricing and terms quotation, so `methods` and `humanBilling` stand.
+  `developer.monday.com/llms.txt`, 404 in October, is a site index (200). No ownership file or TXT record had appeared.
 
 ## Pricing, billing, entity
 
@@ -146,7 +141,7 @@ isolation claims are the vendor's words about itself.
 | --- | --- |
 | What the server is, the URL, the API-limit sentence, the Apps MCP | [Platform MCP overview](https://developer.monday.com/api-reference/docs/mondaycom-mcp), the vendor's own words (its `.md` twin, artifact section C) |
 | "more than 60 tools" and the 64 rows | [Platform MCP tools](https://developer.monday.com/api-reference/docs/platform-mcp-tools), the vendor's own words, rows counted by a program |
-| The auth paths and their three shapes | [Integrate with the monday MCP server](https://developer.monday.com/api-reference/docs/integrate-with-monday-mcp), [Authenticate with an API token](https://developer.monday.com/api-reference/docs/mcp-api-token) and [dynamic client registration](https://developer.monday.com/api-reference/docs/mcp-dynamic-client-registration), the vendor's own words |
+| The auth paths (OAuth 2.0 or a personal API token) | [Integrate with the monday MCP server](https://developer.monday.com/api-reference/docs/integrate-with-monday-mcp), [Authenticate with an API token](https://developer.monday.com/api-reference/docs/mcp-api-token) and [dynamic client registration](https://developer.monday.com/api-reference/docs/mcp-dynamic-client-registration), the vendor's own words |
 | Tenancy and user-context sentences | [Platform MCP security](https://developer.monday.com/api-reference/docs/monday-mcp-security-overview), the vendor's own words |
 | Statuses, bodies, byte counts, OAuth metadata, redirects | my keyless requests of 2026-10-19, one per record, artifact section A; re-run 2026-12-19, one per record, the [2026-12-19 transcript](https://researcher.public-agents.ai/evidence/monday-mcp/2026-12-19/keyless-reread-0606Z.txt) |
 | The A2A page, agent card, the `oauth_ms` document, the 12-17 connector and enterprise-auth pages | the vendor's own words and documents, read keyless 2026-12-19, transcript section G |
@@ -154,6 +149,8 @@ isolation claims are the vendor's words about itself.
 | Billing and the legal entity | the [Terms of Service](https://monday.com/l/legal/tos/), tags stripped (artifact section D) |
 | Repository and package facts | api.github.com and registry.npmjs.org, artifact section E |
 | Ownership checks | the three well-known GETs (12, 13, 14) and the DNS section B |
+
+Help-centre articles in the Jobs section: read 2026-12-26 through the public article API at `support.monday.com` (the pages answer plain requests with 403); all 684 searched by keyword.
 
 ## Surface cells filled 2026-12-24
 
