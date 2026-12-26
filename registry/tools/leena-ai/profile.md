@@ -24,9 +24,9 @@ The mechanism is `send_message`, the primary one of the server's three tools, wh
 
 **Measure by measure, all three empty.** The job's measures are answer accuracy, deflection from the HR inbox, and escalation correctness. The guide is mechanism and names no quality number for any of them. The only auto-resolution figure I found anywhere, an over-70% ticket rate, is on the [homepage](https://leena.ai/) as a stat tile, "70%+" above the label "Tickets auto-resolved" (a stylesheet renders the label in capitals), and in the page's meta description ("70%+ tickets auto-resolved"). The homepage read 2026-11-19 is a redesign; the customer quotation this entry first cited for the same figure is no longer on it; it is a sitewide stat across HR and IT tickets with no population, period or method. Auto-resolving a ticket is not the accuracy of a policy answer or the correctness of an escalation, so it fills none of the three cells, which stay empty.
 
-## Six more jobs, read 2026-12-25
+## Eight more jobs, six read 2026-12-25 and two 2026-12-26
 
-This entry was first read for one job. The vendor's site now lists eleven ready-made products across HR, IT and finance, and their pages were read against the registry's jobs. The site refuses plain fetches (403), so they were read in Chromium. Every claim is the vendor's. Its figures come from pilots or single customers, many of them unnamed, and nothing was measured here.
+This entry was first read for one job. The vendor's site now lists eleven ready-made products across HR, IT and finance, and their pages were read against the registry's jobs. The site refused plain fetches (403) that day, so they were read in Chromium; on 2026-12-26 it answered some plain requests and refused others, and the catalogue was confirmed in Chromium. Every claim is the vendor's. Its figures come from pilots or single customers, many of them unnamed, and nothing was measured here.
 
 - **`it.answer-internal-knowledge-questions`.** The sentence quoted above covers IT as well as HR: "Ask HR, IT, and policy questions and get answers grounded in your knowledge base, complete with clickable, authenticated source links."
 - **`it.resolve-tier1-it-requests`.** [Universal IT Assistant](https://leena.ai/product/universal-it-assistant): "It answers from your knowledge base, and it does the fix in your systems: resets the password, assigns the license, restarts the virtual desktop. What it can’t fix becomes a ticket with the context attached." The page's figure, 94% "Of 152,514 IT requests resolved automatically or deflected", adds two different outcomes together.
@@ -34,6 +34,10 @@ This entry was first read for one job. The vendor's site now lists eleven ready-
 - **`fin.flag-anomalous-transactions`.** Same page: 100% "Of payments screened for duplicates and bank changes before release", with "sanctions and denied-party screening" as a connected system. It does not mention unusual amounts, which the job also lists.
 - **`fin.reconcile-accounts`.** [GL Accounting](https://leena.ai/product/gl-accounting-ai-colleague): the product's work is "preparing reconciliations, explaining differences and chasing owners", and its pilot figure is 99%+ "Of transactions matched automatically".
 - **`fin.draft-variance-commentary`.** [Reporting & Insights](https://leena.ai/product/financial-reporting-insights-ai-colleague): it "explains the variances and drafts the commentary your analysts write by hand today", with "every figure traced to its source".
+- **`fin.collect-overdue-receivables`.** The [catalogue](https://leena.ai/ai-colleagues-catalogue) lists a Billing & AR Operations Assistant that "creates and emails invoices with dunning, segments aging AR for reminders and P2P tracking, and resolves disputes via credits". Its "Learn more" panel names the procedures "Collections Nudge & Promise-to-Pay" and "Credit Memo & Dispute Handling". Write-offs are not mentioned there; the [Order to Cash](https://leena.ai/product/order-to-cash-ai-colleague) page only names "Bad Debt" as a use case.
+- **`it.provision-and-revoke-access`.** The same catalogue lists an Identity and Access Management Specialist: "provisioning role-based access, updating permissions on transfers, and securely disabling accounts and tokens on exit". Its panel names "Joiner Access Pack", "Mover Reconciliation" and "Leaver Disablement Sweep", and integrations with Microsoft Entra ID, Okta and JumpCloud. The card mentions no record of who held what, and no licenses or devices; the [onboarding page](https://leena.ai/product/onboarding-ops-ai-colleague) covers accounts and devices for joiners.
+
+**These two rest on little text.** Each is a catalogue card and a panel of names; neither describes how the work is done. Until 2026-12-26 this entry said no page read covers a change of role or describes the chasing; it had not read the catalogue.
 
 **People stay in the finance loop.** The Procure to Pay page says "Anything that posts, holds, pays or changes vendor bank details waits for a person to approve", and the GL page says much the same of entries and period closes.
 
@@ -41,10 +45,9 @@ This entry was first read for one job. The vendor's site now lists eleven ready-
 
 **Read and left empty.**
 
-- `it.provision-and-revoke-access`: accounts are set up for joiners and removed for leavers. No page read covers a change of role.
 - `hr.screen-applications`: "Knockout questions and eligibility rules run on their own." No score or reason for the recruiter is mentioned.
 - `hr.schedule-interviews`: it books interviews. Panel calendars are not mentioned.
-- `fin.collect-overdue-receivables`: overdue accounts are named as a problem. No page read describes the chasing.
+- `scm.reorder-inventory` and `proc.compare-supplier-quotes`: catalogue cards mention "automating reorders" and "normalizing bids for fair comparison". Neither mentions a service level, or calling out the differences that matter.
 
 ## The orchestrator seam worth naming
 

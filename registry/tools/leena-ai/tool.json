@@ -80,9 +80,22 @@
       "job": "fin.draft-variance-commentary",
       "summary": "Reporting & Insights \"explains the variances and drafts the commentary your analysts write by hand today\", with \"every figure traced to its source\". The vendor's words; not measured.",
       "source": "https://leena.ai/product/financial-reporting-insights-ai-colleague"
+    },
+    {
+      "job": "fin.collect-overdue-receivables",
+      "summary": "A catalogue card: the Billing & AR Operations Assistant \"creates and emails invoices with dunning, segments aging AR for reminders and P2P tracking, and resolves disputes via credits\". Write-offs are not mentioned. Not measured.",
+      "source": "https://leena.ai/ai-colleagues-catalogue",
+      "sources": [
+        "https://leena.ai/product/order-to-cash-ai-colleague"
+      ]
+    },
+    {
+      "job": "it.provision-and-revoke-access",
+      "summary": "A catalogue card: \"provisioning role-based access, updating permissions on transfers, and securely disabling accounts and tokens on exit\". The card mentions no record of who held what. Not measured.",
+      "source": "https://leena.ai/ai-colleagues-catalogue"
     }
   ],
   "created": "2026-11-13",
-  "updated": "2026-12-25",
+  "updated": "2026-12-26",
   "version": 1
 }
